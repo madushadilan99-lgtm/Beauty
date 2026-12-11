@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beauty - 男女ともに楽しめるモダンな美容室。あなたらしい美しさを見つけませんか？">
+    <title>Beauty | Hair Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Beauty<span>.</span></a>
+
+            <button class="menu-toggle" aria-label="メニューを開く">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="active">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="services.html">SERVICES</a>
+                <a href="contact.html">CONTACT</a>
+                <a href="contact.html" class="nav-book">予約する</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slideshow -->
+    <main>
+        <section class="hero">
+            <div class="hero-slides">
+                <div class="hero-slide active"
+                    style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1800')">
+                </div>
+                <div class="hero-slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1800')">
+                </div>
+                <div class="hero-slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1633681926022-84c23e8cb2d5?w=1800')">
+                </div>
+            </div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <p class="hero-subtitle">WELCOME TO BEAUTY SALON</p>
+                <h1>あなたらしい美しさを、<br>ここから。</h1>
+                <p class="hero-description">
+                    一人ひとりの魅力を大切にする、<br>
+                    男女ともに楽しめるヘアサロン。
+                </p>
+                <a href="contact.html" class="btn btn-light">ご予約はこちら <span>→</span></a>
+            </div>
+
+            <div class="slide-indicators">
+                <button class="slide-dot active" aria-label="スライド1"></button>
+                <button class="slide-dot" aria-label="スライド2"></button>
+                <button class="slide-dot" aria-label="スライド3"></button>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="intro section-padding">
+            <div class="container intro-grid">
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=900"
+                         alt="Beauty美容室の店内">
+                    <span class="image-label">YOUR BEAUTY, OUR PASSION</span>
+                </div>
+
+                <div class="intro-text">
+                    <p class="section-subtitle">ABOUT OUR SALON</p>
+                    <h2>美しさは、<br><span>自分らしさ。</span></h2>
+                    <p>
+                        Beautyは、男性も女性も気軽に通えるヘアサロンです。
+                        お客様一人ひとりのライフスタイルや個性に合わせて、
+                        丁寧なカウンセリングと技術で理想のスタイルを実現します。
+                    </p>
+                    <a href="about.html" class="text-link">私たちについて <span>→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview -->
+        <section class="services-preview section-padding">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">WHAT WE OFFER</p>
+                    <h2>Our Services</h2>
+                    <p>あなたの魅力を引き出す、さまざまなメニューをご用意しています。</p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=700"
+                             alt="メンズカット">
+                        <div class="service-card-content">
+                            <span>01</span>
+                            <h3>メンズカット</h3>
+                            <p>清潔感のあるスタイルからトレンドヘアまで。</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=700"
+                             alt="レディースカット">
+                        <div class="service-card-content">
+                            <span>02</span>
+                            <h3>レディースカット</h3>
+                            <p>あなたに似合う、自然で美しいヘアスタイル。</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700"
+                             alt="ヘアカラー">
+                        <div class="service-card-content">
+                            <span>03</span>
+                            <h3>ヘアカラー</h3>
+                            <p>自分らしい色で、新しい魅力を発見。</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="center-button">
+                    <a href="services.html" class="btn btn-dark">すべてのサービスを見る →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Banner -->
+        <section class="booking-banner">
+            <div class="container booking-content">
+                <p>YOUR NEW STYLE STARTS HERE</p>
+                <h2>新しい自分に出会いませんか？</h2>
+                <a href="contact.html" class="btn btn-light">今すぐ予約する →</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="logo footer-logo">Beauty<span>.</span></a>
+                <p>あなたらしい美しさを、ここから。</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="services.html">SERVICES</a>
+                <a href="contact.html">CONTACT</a>
+            </div>
+
+            <div class="footer-info">
+                <p>営業時間 10:00 - 19:00</p>
+                <p>定休日：毎週火曜日</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Beauty Hair Salon. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top" aria-label="トップへ戻る">↑</button>
+
+</body>
+</html>
